@@ -1,0 +1,105 @@
+{
+  "run_id": "20261223T081346Z",
+  "duckdb_version": "1.5.1",
+  "database_path": "data/zippto.duckdb",
+  "database_size_mib": 152.51,
+  "overall_status": "PASS",
+  "prior_layers_unchanged": true,
+  "source_files_unchanged_post": true,
+  "validation_checks_total": 29,
+  "validation_checks_failed": 0,
+  "step_timings": [
+    {
+      "script": "sql/02_marts/01_dimensions.sql",
+      "duration_ms": 31.12
+    },
+    {
+      "script": "sql/02_marts/02_facts_and_store_nights.sql",
+      "duration_ms": 595.67
+    },
+    {
+      "script": "sql/02_marts/03_order_economics.sql",
+      "duration_ms": 855.45
+    },
+    {
+      "script": "sql/02_marts/04_summary_marts.sql",
+      "duration_ms": 286.6
+    },
+    {
+      "script": "sql/03_questions/01_business_questions.sql",
+      "duration_ms": 15.49
+    }
+  ],
+  "mart_tables": [
+    {
+      "table_name": "mart.business_question_answers",
+      "rows": 11,
+      "cols": 6
+    },
+    {
+      "table_name": "mart.dim_customers",
+      "rows": 42000,
+      "cols": 6
+    },
+    {
+      "table_name": "mart.dim_date",
+      "rows": 112,
+      "cols": 12
+    },
+    {
+      "table_name": "mart.dim_hour_band",
+      "rows": 24,
+      "cols": 6
+    },
+    {
+      "table_name": "mart.dim_riders",
+      "rows": 240,
+      "cols": 2
+    },
+    {
+      "table_name": "mart.dim_stores",
+      "rows": 28,
+      "cols": 3
+    },
+    {
+      "table_name": "mart.fact_order_economics",
+      "rows": 316981,
+      "cols": 41
+    },
+    {
+      "table_name": "mart.fact_orders",
+      "rows": 316981,
+      "cols": 28
+    },
+    {
+      "table_name": "mart.fact_refunds",
+      "rows": 10005,
+      "cols": 28
+    },
+    {
+      "table_name": "mart.fact_store_night_costs",
+      "rows": 896,
+      "cols": 11
+    },
+    {
+      "table_name": "mart.mart_city_hour_band_economics",
+      "rows": 12,
+      "cols": 31
+    },
+    {
+      "table_name": "mart.mart_customer_night_metrics",
+      "rows": 42000,
+      "cols": 31
+    },
+    {
+      "table_name": "mart.mart_unit_economics_by_hour_band",
+      "rows": 9,
+      "cols": 13
+    },
+    {
+      "table_name": "mart.mart_weekly_city_performance",
+      "rows": 96,
+      "cols": 23
+    }
+  ]
+}

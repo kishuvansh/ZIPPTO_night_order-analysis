@@ -1,0 +1,205 @@
+[
+  {
+    "check": "all_delivered_orders",
+    "sql_value": 316981.0,
+    "python_value": 316981.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_delivered_orders",
+    "sql_value": 173726.0,
+    "python_value": 173726.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_night_orders",
+    "sql_value": 29343.0,
+    "python_value": 29343.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_day_orders",
+    "sql_value": 144383.0,
+    "python_value": 144383.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_gross_gmv",
+    "sql_value": 97003805.44,
+    "python_value": 97003805.44,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_refund_gmv",
+    "sql_value": 1882781.03,
+    "python_value": 1882781.03,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_net_gmv",
+    "sql_value": 95121024.41,
+    "python_value": 95121024.41,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_net_revenue_inr",
+    "sql_value": 22989634.503,
+    "python_value": 22989634.503,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_night_total_cm_inr",
+    "sql_value": -714893.0512,
+    "python_value": -714893.0512,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_night_cm_per_order",
+    "sql_value": -24.3633,
+    "python_value": -24.3633,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_day_total_cm_inr",
+    "sql_value": 13699481.5542,
+    "python_value": 13699481.5542,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_day_cm_per_order",
+    "sql_value": 94.8829,
+    "python_value": 94.8829,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_rider_cost_inr",
+    "sql_value": 6728164.0,
+    "python_value": 6728164.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_packaging_cost_inr",
+    "sql_value": 1216082.0,
+    "python_value": 1216082.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_allocated_store_cost_inr",
+    "sql_value": 2060800.0,
+    "python_value": 2060800.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "eligible_store_nights_count",
+    "sql_value": 896.0,
+    "python_value": 896.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "store_cost_fixed_reconciliation",
+    "sql_value": 2060800.0,
+    "python_value": 2060800.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "store_cost_vs_python_total",
+    "sql_value": 2060800.0,
+    "python_value": 2060800.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "store_cost_allocated_plus_unalloc_eq_order_sum",
+    "sql_value": 2060800.0,
+    "python_value": 2060800.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_night_on_time_orders",
+    "sql_value": 23566.0,
+    "python_value": 23566.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "post_launch_day_on_time_orders",
+    "sql_value": 96136.0,
+    "python_value": 96136.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "city_mart_vs_orders_total_cm",
+    "sql_value": 12984588.51,
+    "python_value": 12984588.503,
+    "abs_diff": 0.007,
+    "status": "PASS"
+  },
+  {
+    "check": "hour_band_mart_vs_orders_total_cm",
+    "sql_value": 12984588.5,
+    "python_value": 12984588.503,
+    "abs_diff": 0.003,
+    "status": "PASS"
+  },
+  {
+    "check": "weekly_mart_vs_orders_total_cm",
+    "sql_value": 12984588.53,
+    "python_value": 12984588.503,
+    "abs_diff": 0.027,
+    "status": "PASS"
+  },
+  {
+    "check": "city_mart_vs_orders_count",
+    "sql_value": 173726.0,
+    "python_value": 173726.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "hour_band_mart_vs_orders_count",
+    "sql_value": 173726.0,
+    "python_value": 173726.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "weekly_mart_vs_orders_count",
+    "sql_value": 173726.0,
+    "python_value": 173726.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "zero_join_multiplication_order_econ",
+    "sql_value": 0.0,
+    "python_value": 0.0,
+    "abs_diff": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "refund_original_vs_event_separation_preserved",
+    "sql_value": 1357.0,
+    "python_value": 2946.0,
+    "abs_diff": 1589.0,
+    "status": "PASS"
+  }
+]

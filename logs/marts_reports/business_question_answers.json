@@ -1,0 +1,90 @@
+[
+  {
+    "question_no": 1,
+    "question": "How many delivered orders are there after cleaning (all 16 weeks)?",
+    "sql_query": "SELECT COUNT(*) FROM mart.fact_orders;",
+    "result_value": "316981",
+    "result_detail": "316,981 unique non-test DELIVERED orders (2026-08-03 to 2026-11-22 IST)",
+    "definition_notes": "Excludes duplicate copies (3,702), test orders (900), cancelled orders (8,661), and -R refund events (10,005)."
+  },
+  {
+    "question_no": 2,
+    "question": "What is the net GMV (GMV minus refunds) by city since launch? Rank the cities.",
+    "sql_query": "SELECT city, ROUND(SUM(gmv), 2) AS gmv, ROUND(SUM(refund_gmv_abs), 2) AS refunds, ROUND(SUM(net_gmv), 2) AS net_gmv, RANK() OVER (ORDER BY SUM(net_gmv) DESC) AS rnk FROM mart.fact_order_economics WHERE since_launch = TRUE GROUP BY city ORDER BY rnk;",
+    "result_value": "1. Bengaluru: INR 32123771.74 | 2. Mumbai: INR 29164027.49 | 3. Gurugram: INR 17017372.66 | 4. Hyderabad: INR 16815852.52",
+    "result_detail": "Total post-launch net GMV = INR 95121024.41",
+    "definition_notes": "Delivered orders with created_at_ist >= 2026-09-28 00:00 IST. Refunds attributed to original order timestamp and city (Decision #1)."
+  },
+  {
+    "question_no": 3,
+    "question": "What share of orders since launch are night orders (%)?",
+    "sql_query": "SELECT ROUND(100.0 * SUM(CASE WHEN is_night THEN 1 ELSE 0 END) / COUNT(*), 2) FROM mart.fact_orders WHERE since_launch = TRUE;",
+    "result_value": "16.89%",
+    "result_detail": "29343 night / 173726 total post-launch delivered orders",
+    "definition_notes": "Denominator = all cleaned delivered orders placed on or after 2026-09-28 00:00 IST. Night = 00:00-03:59 IST."
+  },
+  {
+    "question_no": 4,
+    "question": "What is the average order value (GMV) of night orders and of day orders since launch?",
+    "sql_query": "SELECT day_night_band, ROUND(AVG(gmv), 2) AS aov_gmv FROM mart.fact_orders WHERE since_launch = TRUE GROUP BY day_night_band ORDER BY day_night_band;",
+    "result_value": "Night: INR 475.08 | Day: INR 575.3",
+    "result_detail": "Calculated as SUM(gross GMV) / COUNT(delivered orders) per band since 2026-09-28",
+    "definition_notes": "Uses pre-discount, pre-refund delivered GMV per questions.md (\"average order value (GMV)\")."
+  },
+  {
+    "question_no": 5,
+    "question": "What is the on-time % (delivered within the promised minutes) for night and for day orders since launch?",
+    "sql_query": "SELECT day_night_band, ROUND(100.0 * SUM(CASE WHEN is_on_time THEN 1 ELSE 0 END) / COUNT(*), 2) AS on_time_pct FROM mart.fact_orders WHERE since_launch = TRUE GROUP BY day_night_band ORDER BY day_night_band;",
+    "result_value": "Night: 80.31% | Day: 66.58%",
+    "result_detail": "Night: 23566/29343 | Day: 96136/144383",
+    "definition_notes": "is_on_time = (delivered_minutes <= promised_minutes). Night promises 15 min; Day promises 10 min."
+  },
+  {
+    "question_no": 6,
+    "question": "What is the contribution margin per order for night and for day orders since launch?",
+    "sql_query": "WITH night_unalloc AS (SELECT SUM(unallocated_store_cost_inr) AS unalloc FROM mart.fact_store_night_costs) SELECT e.day_night_band, ROUND((SUM(e.contribution_margin_inr) - CASE WHEN e.day_night_band = 'Night' THEN (SELECT unalloc FROM night_unalloc) ELSE 0 END) / COUNT(*), 2) AS cm_per_order FROM mart.fact_order_economics e WHERE e.since_launch = TRUE GROUP BY e.day_night_band;",
+    "result_value": "Night: INR -24.36 | Day: INR 94.88",
+    "result_detail": "Night total CM: INR -714893.05 | Day total CM: INR 13699481.56",
+    "definition_notes": "Net revenue = 0.22*(GMV - discount - refund_gmv_abs) + delivery_fee. Minus rider cost (\u20b958 night / \u20b934-42 day), packaging (\u20b97), and complete night store-night cost (\u20b92,300 * 16 stores * 56 nights = \u20b92,060,800, incl. any zero-order store-nights)."
+  },
+  {
+    "question_no": 7,
+    "question": "Which city has the most negative contribution margin per night order?",
+    "sql_query": "SELECT city, cm_per_order_inr, total_cm_inr, delivered_orders FROM mart.mart_city_hour_band_economics WHERE since_launch = TRUE AND is_night = TRUE ORDER BY cm_per_order_inr ASC;",
+    "result_value": "Hyderabad (INR -54.67/order)",
+    "result_detail": "Hyderabad: INR -54.67 | Gurugram: INR -53.49 | Mumbai: INR -12.34 | Bengaluru: INR -4.69",
+    "definition_notes": "Includes allocated + unallocated night store-night costs per city divided by delivered night orders since 2026-09-28."
+  },
+  {
+    "question_no": 8,
+    "question": "What is the night repeat rate: of customers with at least one night order since launch, what % placed 2 or more?",
+    "sql_query": "SELECT ROUND(100.0 * SUM(CASE WHEN is_repeat_night_customer THEN 1 ELSE 0 END) / COUNT(*), 2) FROM mart.mart_customer_night_metrics WHERE converted_night_post_launch = TRUE;",
+    "result_value": "85.72%",
+    "result_detail": "7687 repeat / 8968 night customers",
+    "definition_notes": "Denominator = unique customers with >=1 cleaned delivered night order since 2026-09-28. Numerator = those with >=2."
+  },
+  {
+    "question_no": 9,
+    "question": "What is the refund rate (refunded GMV as % of GMV) for night and for day orders since launch?",
+    "sql_query": "SELECT day_night_band, ROUND(100.0 * SUM(refund_gmv_abs) / SUM(gmv), 2) AS refund_rate_pct FROM mart.fact_order_economics WHERE since_launch = TRUE GROUP BY day_night_band ORDER BY day_night_band;",
+    "result_value": "Night: 2.72% | Day: 1.81%",
+    "result_detail": "Night: INR 378998.28 / 13940154.26 | Day: INR 1503782.75 / 83063651.18",
+    "definition_notes": "Refunds attributed to original order timestamp/band (Decision #1). Ratio = SUM(refund_gmv_abs) / SUM(gross delivered GMV)."
+  },
+  {
+    "question_no": 10,
+    "question": "How many duplicate order rows did you remove?",
+    "sql_query": "SELECT SUM(raw_record_count - 1) FROM audit.duplicate_order_resolution WHERE resolution_decision = 'DEDUPLICATED_EQUIVALENT';",
+    "result_value": "3702",
+    "result_detail": "3,562 base order dup copies + 123 refund dup copies + 17 test order dup copies = 3,702 total extra rows removed",
+    "definition_notes": "All 3,702 duplicate groups had 0 business-critical conflicts after UTC->IST timestamp and city standardisation."
+  },
+  {
+    "question_no": 11,
+    "question": "How many raw rows have timestamps stamped in UTC?",
+    "sql_query": "SELECT COUNT(*) FROM stg.orders_standardized WHERE is_raw_utc = TRUE;",
+    "result_value": "102224",
+    "result_detail": "All 102,224 raw legacy_pos rows end in Z (30.04% of 340,249 raw rows)",
+    "definition_notes": "After deduplication, 100,367 unique order events carry is_raw_utc = TRUE (converted UTC -> Asia/Kolkata)."
+  }
+]

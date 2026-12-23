@@ -1,0 +1,54 @@
+[
+  {
+    "city": "Bengaluru",
+    "eligible_store_nights": 224,
+    "zero_order_nights": 0.0,
+    "min_ord": 24,
+    "med_ord": 45.0,
+    "max_ord": 66,
+    "total_night_orders": 10070.0,
+    "fixed_cost_inr": 515200.0,
+    "allocated_cost_inr": 515200.0,
+    "unallocated_cost_inr": 0.0,
+    "avg_store_cost_per_order": 51.16
+  },
+  {
+    "city": "Gurugram",
+    "eligible_store_nights": 224,
+    "zero_order_nights": 0.0,
+    "min_ord": 10,
+    "med_ord": 23.0,
+    "max_ord": 35,
+    "total_night_orders": 5239.0,
+    "fixed_cost_inr": 515200.0,
+    "allocated_cost_inr": 515200.0,
+    "unallocated_cost_inr": 0.0,
+    "avg_store_cost_per_order": 98.34
+  },
+  {
+    "city": "Hyderabad",
+    "eligible_store_nights": 224,
+    "zero_order_nights": 0.0,
+    "min_ord": 12,
+    "med_ord": 22.5,
+    "max_ord": 34,
+    "total_night_orders": 5061.0,
+    "fixed_cost_inr": 515200.0,
+    "allocated_cost_inr": 515200.0,
+    "unallocated_cost_inr": 0.0,
+    "avg_store_cost_per_order": 101.8
+  },
+  {
+    "city": "Mumbai",
+    "eligible_store_nights": 224,
+    "zero_order_nights": 0.0,
+    "min_ord": 21,
+    "med_ord": 40.0,
+    "max_ord": 61,
+    "total_night_orders": 8973.0,
+    "fixed_cost_inr": 515200.0,
+    "allocated_cost_inr": 515200.0,
+    "unallocated_cost_inr": 0.0,
+    "avg_store_cost_per_order": 57.42
+  }
+]

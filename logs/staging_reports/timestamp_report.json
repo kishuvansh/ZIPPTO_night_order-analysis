@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "deduplicated_order_events",
+    "timestamp_format": "ISO_UTC_Z",
+    "source_timezone": "UTC",
+    "source_system": "legacy_pos",
+    "is_raw_utc": true,
+    "row_count": 100367,
+    "valid_count": 100367.0,
+    "invalid_count": 0.0,
+    "min_created_at_ist": "2026-08-03T06:00:34.000",
+    "max_created_at_ist": "2026-11-23T05:03:47.000"
+  },
+  {
+    "stage": "deduplicated_order_events",
+    "timestamp_format": "NAIVE_SPACE_IST",
+    "source_timezone": "IST_ASSUMED",
+    "source_system": "app",
+    "is_raw_utc": false,
+    "row_count": 236180,
+    "valid_count": 236180.0,
+    "invalid_count": 0.0,
+    "min_created_at_ist": "2026-08-03T06:00:31.000",
+    "max_created_at_ist": "2026-11-23T04:33:26.000"
+  },
+  {
+    "stage": "raw_orders",
+    "timestamp_format": "ISO_UTC_Z",
+    "source_timezone": "UTC",
+    "source_system": "legacy_pos",
+    "is_raw_utc": true,
+    "row_count": 102224,
+    "valid_count": 102224.0,
+    "invalid_count": 0.0,
+    "min_created_at_ist": "2026-08-03T06:00:34.000",
+    "max_created_at_ist": "2026-11-23T05:03:47.000"
+  },
+  {
+    "stage": "raw_orders",
+    "timestamp_format": "NAIVE_SPACE_IST",
+    "source_timezone": "IST_ASSUMED",
+    "source_system": "app",
+    "is_raw_utc": false,
+    "row_count": 238025,
+    "valid_count": 238025.0,
+    "invalid_count": 0.0,
+    "min_created_at_ist": "2026-08-03T06:00:31.000",
+    "max_created_at_ist": "2026-11-23T04:33:26.000"
+  }
+]

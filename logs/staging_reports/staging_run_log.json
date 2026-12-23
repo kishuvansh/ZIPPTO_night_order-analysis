@@ -1,0 +1,170 @@
+{
+  "run_id": "20261222T140111Z",
+  "duckdb_version": "1.5.1",
+  "database_path": "data/zippto.duckdb",
+  "database_size_mib": 132.51,
+  "started_at_utc": "2026-12-22T14:01:11.727531+00:00",
+  "finished_at_utc": "2026-12-22T14:01:16.664398+00:00",
+  "overall_status": "PASS",
+  "source_files_unchanged_pre": true,
+  "source_files_unchanged_post": true,
+  "raw_tables_unchanged": true,
+  "quarantined_rows": 0,
+  "dq_checks_total": 36,
+  "dq_checks_failed": 0,
+  "refund_audit": {
+    "unique_refunds": 10005,
+    "matched_refunds": 10005.0,
+    "unmatched_refunds": 0.0,
+    "min_lag_hours": 6.0,
+    "median_lag_hours": 6.0,
+    "max_lag_hours": 6.0,
+    "full_refunds": 66.0,
+    "partial_refunds": 9939.0,
+    "refunds_spilling_into_night": 2946.0
+  },
+  "step_timings": [
+    {
+      "script": "01_stg_dimensions.sql",
+      "duration_ms": 55.37
+    },
+    {
+      "script": "02_stg_orders_standardized.sql",
+      "duration_ms": 1440.5
+    },
+    {
+      "script": "03_dup_resolution.sql",
+      "duration_ms": 1011.33
+    },
+    {
+      "script": "04_stg_order_events.sql",
+      "duration_ms": 1664.43
+    },
+    {
+      "script": "05_dq_validation.sql",
+      "duration_ms": 47.52
+    }
+  ],
+  "tables": [
+    {
+      "schema": "audit",
+      "table": "audit.city_report",
+      "rows": 13,
+      "cols": 6
+    },
+    {
+      "schema": "audit",
+      "table": "audit.cross_table_city_check",
+      "rows": 4,
+      "cols": 3
+    },
+    {
+      "schema": "audit",
+      "table": "audit.dq_validation_results",
+      "rows": 36,
+      "cols": 5
+    },
+    {
+      "schema": "audit",
+      "table": "audit.duplicate_order_resolution",
+      "rows": 3702,
+      "cols": 15
+    },
+    {
+      "schema": "audit",
+      "table": "audit.quarantined_orders",
+      "rows": 0,
+      "cols": 37
+    },
+    {
+      "schema": "audit",
+      "table": "audit.reconciliation_summary",
+      "rows": 17,
+      "cols": 5
+    },
+    {
+      "schema": "audit",
+      "table": "audit.timestamp_report",
+      "rows": 4,
+      "cols": 10
+    },
+    {
+      "schema": "stg",
+      "table": "stg.cancelled_orders",
+      "rows": 8661,
+      "cols": 25
+    },
+    {
+      "schema": "stg",
+      "table": "stg.cost_rider_by_hour",
+      "rows": 24,
+      "cols": 4
+    },
+    {
+      "schema": "stg",
+      "table": "stg.cost_sheet",
+      "rows": 1,
+      "cols": 4
+    },
+    {
+      "schema": "stg",
+      "table": "stg.customers",
+      "rows": 42000,
+      "cols": 7
+    },
+    {
+      "schema": "stg",
+      "table": "stg.delivered_orders",
+      "rows": 316981,
+      "cols": 25
+    },
+    {
+      "schema": "stg",
+      "table": "stg.experiment_assignment",
+      "rows": 42000,
+      "cols": 7
+    },
+    {
+      "schema": "stg",
+      "table": "stg.order_events",
+      "rows": 336547,
+      "cols": 33
+    },
+    {
+      "schema": "stg",
+      "table": "stg.orders_deduplicated",
+      "rows": 336547,
+      "cols": 28
+    },
+    {
+      "schema": "stg",
+      "table": "stg.orders_standardized",
+      "rows": 340249,
+      "cols": 36
+    },
+    {
+      "schema": "stg",
+      "table": "stg.refund_events",
+      "rows": 10005,
+      "cols": 28
+    },
+    {
+      "schema": "stg",
+      "table": "stg.riders",
+      "rows": 240,
+      "cols": 4
+    },
+    {
+      "schema": "stg",
+      "table": "stg.stores",
+      "rows": 28,
+      "cols": 6
+    },
+    {
+      "schema": "stg",
+      "table": "stg.test_orders",
+      "rows": 900,
+      "cols": 24
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "sort_order": 1,
+    "metric": "raw_orders",
+    "category": "Non-exclusive raw total",
+    "row_count": 340249.0,
+    "notes": "Total rows landed in raw.orders (unchanged from source)"
+  },
+  {
+    "sort_order": 2,
+    "metric": "raw_utc_timestamp_rows",
+    "category": "Overlapping raw flag",
+    "row_count": 102224.0,
+    "notes": "Raw rows ending in Z (legacy_pos), converted UTC -> Asia/Kolkata"
+  },
+  {
+    "sort_order": 3,
+    "metric": "raw_noncanonical_city_rows",
+    "category": "Overlapping raw flag",
+    "row_count": 102359.0,
+    "notes": "Raw rows with alias, case, or trailing whitespace city value"
+  },
+  {
+    "sort_order": 4,
+    "metric": "raw_test_rows",
+    "category": "Overlapping raw flag",
+    "row_count": 917.0,
+    "notes": "Raw rows flagged is_test=True (includes duplicate test copies)"
+  },
+  {
+    "sort_order": 5,
+    "metric": "raw_refund_rows",
+    "category": "Overlapping raw flag",
+    "row_count": 10128.0,
+    "notes": "Raw refund rows (includes duplicate refund copies)"
+  },
+  {
+    "sort_order": 6,
+    "metric": "raw_cancelled_rows",
+    "category": "Overlapping raw flag",
+    "row_count": 8793.0,
+    "notes": "Raw cancelled rows (includes test & duplicate cancelled copies)"
+  },
+  {
+    "sort_order": 7,
+    "metric": "raw_delivered_rows",
+    "category": "Overlapping raw flag",
+    "row_count": 321328.0,
+    "notes": "Raw delivered rows (includes test & duplicate delivered copies)"
+  },
+  {
+    "sort_order": 8,
+    "metric": "duplicate_groups_resolved",
+    "category": "Deduplication audit",
+    "row_count": 3702.0,
+    "notes": "Duplicate order_id groups proven equivalent after standardisation"
+  },
+  {
+    "sort_order": 9,
+    "metric": "duplicate_copies_removed",
+    "category": "Disjoint deduction",
+    "row_count": 3702.0,
+    "notes": "Extra duplicate copies collapsed (raw total - unique events - quarantined)"
+  },
+  {
+    "sort_order": 10,
+    "metric": "quarantined_rows",
+    "category": "Disjoint deduction",
+    "row_count": 0.0,
+    "notes": "Rows held in audit.quarantined_orders for manual review"
+  },
+  {
+    "sort_order": 11,
+    "metric": "unique_order_events",
+    "category": "Disjoint staging total",
+    "row_count": 336547.0,
+    "notes": "stg.order_events = delivered + cancelled + refund + test + unknown"
+  },
+  {
+    "sort_order": 12,
+    "metric": "stg_delivered_orders",
+    "category": "Disjoint event class",
+    "row_count": 316981.0,
+    "notes": "Unique non-test DELIVERED orders"
+  },
+  {
+    "sort_order": 13,
+    "metric": "stg_cancelled_orders",
+    "category": "Disjoint event class",
+    "row_count": 8661.0,
+    "notes": "Unique non-test CANCELLED orders"
+  },
+  {
+    "sort_order": 14,
+    "metric": "stg_refund_events",
+    "category": "Disjoint event class",
+    "row_count": 10005.0,
+    "notes": "Unique REFUNDED (-R) events linked to original orders"
+  },
+  {
+    "sort_order": 15,
+    "metric": "stg_test_orders",
+    "category": "Disjoint event class",
+    "row_count": 900.0,
+    "notes": "Unique is_test=True orders retained for audit"
+  },
+  {
+    "sort_order": 16,
+    "metric": "stg_unknown_classification",
+    "category": "Disjoint event class",
+    "row_count": 0.0,
+    "notes": "Must be 0"
+  },
+  {
+    "sort_order": 17,
+    "metric": "reconciliation_diff",
+    "category": "Invariant check (must be 0)",
+    "row_count": 0.0,
+    "notes": "raw_orders - duplicate_copies_removed - quarantined_rows - unique_order_events"
+  }
+]

@@ -1,0 +1,75 @@
+# =============================================================================
+# Databases & Generated Large Binary Artifacts (never commit to GitHub)
+# =============================================================================
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+data/*.duckdb*
+*.sqlite
+*.sqlite3
+*.db
+
+# =============================================================================
+# Raw External Dataset (download separately from release URL; see README.md)
+# =============================================================================
+zippto_dataset/
+zippto_night_owl_v1/
+*.zip
+*.tar.gz
+
+# =============================================================================
+# Personal Scratch & Local Experiments (exclude from final submission)
+# =============================================================================
+personalcheck/
+*.local.*
+
+# =============================================================================
+# Secrets, Credentials & Environment Files
+# =============================================================================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+
+# =============================================================================
+# Python / Virtual Environments / Testing
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =============================================================================
+# Jupyter Notebooks
+# =============================================================================
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# =============================================================================
+# OS / IDE / Misc Temp Files
+# =============================================================================
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.swp
+*.bak
+
+# =============================================================================
+# Note: Structured JSON audit logs in logs/ and Markdown reports in reports/
+# ARE intentionally tracked for reproducibility and grading evidence.
+# Compact Parquet marts (if added later for Streamlit Cloud) can live under
+# data/marts_parquet/ and be tracked explicitly if needed.
+# =============================================================================

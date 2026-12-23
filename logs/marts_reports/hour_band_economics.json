@@ -1,0 +1,67 @@
+[
+  {
+    "hour_band": "00-03 Night",
+    "delivered_orders": 29343,
+    "on_time_pct": 80.31,
+    "aov_inr": 475.08,
+    "net_revenue_per_order_inr": 110.87,
+    "rider_cost_per_order_inr": 58.0,
+    "packaging_cost_per_order_inr": 7.0,
+    "store_cost_per_order_inr": 70.23,
+    "cm_pre_store_per_order_inr": 45.87,
+    "cm_per_order_inr": -24.36,
+    "total_cm_inr": -714893.05
+  },
+  {
+    "hour_band": "06-11 Morning",
+    "delivered_orders": 30545,
+    "on_time_pct": 66.46,
+    "aov_inr": 573.51,
+    "net_revenue_per_order_inr": 136.25,
+    "rider_cost_per_order_inr": 34.0,
+    "packaging_cost_per_order_inr": 7.0,
+    "store_cost_per_order_inr": 0.0,
+    "cm_pre_store_per_order_inr": 95.25,
+    "cm_per_order_inr": 95.25,
+    "total_cm_inr": 2909276.88
+  },
+  {
+    "hour_band": "12-16 Afternoon",
+    "delivered_orders": 39435,
+    "on_time_pct": 67.13,
+    "aov_inr": 579.37,
+    "net_revenue_per_order_inr": 137.58,
+    "rider_cost_per_order_inr": 34.0,
+    "packaging_cost_per_order_inr": 7.0,
+    "store_cost_per_order_inr": 0.0,
+    "cm_pre_store_per_order_inr": 96.58,
+    "cm_per_order_inr": 96.58,
+    "total_cm_inr": 3808675.75
+  },
+  {
+    "hour_band": "17-21 Evening",
+    "delivered_orders": 59747,
+    "on_time_pct": 66.1,
+    "aov_inr": 573.48,
+    "net_revenue_per_order_inr": 136.34,
+    "rider_cost_per_order_inr": 34.0,
+    "packaging_cost_per_order_inr": 7.0,
+    "store_cost_per_order_inr": 0.0,
+    "cm_pre_store_per_order_inr": 95.34,
+    "cm_per_order_inr": 95.34,
+    "total_cm_inr": 5696426.92
+  },
+  {
+    "hour_band": "22-23 Late Evening",
+    "delivered_orders": 14656,
+    "on_time_pct": 67.34,
+    "aov_inr": 575.48,
+    "net_revenue_per_order_inr": 136.68,
+    "rider_cost_per_order_inr": 42.0,
+    "packaging_cost_per_order_inr": 7.0,
+    "store_cost_per_order_inr": 0.0,
+    "cm_pre_store_per_order_inr": 87.68,
+    "cm_per_order_inr": 87.68,
+    "total_cm_inr": 1285102.0
+  }
+]

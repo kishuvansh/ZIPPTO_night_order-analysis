@@ -1,0 +1,130 @@
+{
+  "city_report": [
+    {
+      "city_raw": "Bengaluru",
+      "canonical_city": "Bengaluru",
+      "city_issue_type": "CANONICAL",
+      "is_city_mapped": true,
+      "raw_row_count": 80300,
+      "pct_of_raw_orders": 23.6
+    },
+    {
+      "city_raw": "Mumbai",
+      "canonical_city": "Mumbai",
+      "city_issue_type": "CANONICAL",
+      "is_city_mapped": true,
+      "raw_row_count": 72839,
+      "pct_of_raw_orders": 21.408
+    },
+    {
+      "city_raw": "Gurugram",
+      "canonical_city": "Gurugram",
+      "city_issue_type": "CANONICAL",
+      "is_city_mapped": true,
+      "raw_row_count": 42640,
+      "pct_of_raw_orders": 12.532
+    },
+    {
+      "city_raw": "Hyderabad",
+      "canonical_city": "Hyderabad",
+      "city_issue_type": "CANONICAL",
+      "is_city_mapped": true,
+      "raw_row_count": 42111,
+      "pct_of_raw_orders": 12.377
+    },
+    {
+      "city_raw": "Bombay",
+      "canonical_city": "Mumbai",
+      "city_issue_type": "ALIAS_ABBREVIATION",
+      "is_city_mapped": true,
+      "raw_row_count": 15687,
+      "pct_of_raw_orders": 4.61
+    },
+    {
+      "city_raw": "mumbai",
+      "canonical_city": "Mumbai",
+      "city_issue_type": "CASE_ONLY",
+      "is_city_mapped": true,
+      "raw_row_count": 15577,
+      "pct_of_raw_orders": 4.578
+    },
+    {
+      "city_raw": "bengaluru ",
+      "canonical_city": "Bengaluru",
+      "city_issue_type": "CASE_AND_WHITESPACE",
+      "is_city_mapped": true,
+      "raw_row_count": 11624,
+      "pct_of_raw_orders": 3.416
+    },
+    {
+      "city_raw": "Bangalore",
+      "canonical_city": "Bengaluru",
+      "city_issue_type": "ALIAS_ABBREVIATION",
+      "is_city_mapped": true,
+      "raw_row_count": 11578,
+      "pct_of_raw_orders": 3.403
+    },
+    {
+      "city_raw": "BLR",
+      "canonical_city": "Bengaluru",
+      "city_issue_type": "ALIAS_ABBREVIATION",
+      "is_city_mapped": true,
+      "raw_row_count": 11501,
+      "pct_of_raw_orders": 3.38
+    },
+    {
+      "city_raw": "Gurgaon",
+      "canonical_city": "Gurugram",
+      "city_issue_type": "ALIAS_ABBREVIATION",
+      "is_city_mapped": true,
+      "raw_row_count": 9228,
+      "pct_of_raw_orders": 2.712
+    },
+    {
+      "city_raw": "gurugram",
+      "canonical_city": "Gurugram",
+      "city_issue_type": "CASE_ONLY",
+      "is_city_mapped": true,
+      "raw_row_count": 9088,
+      "pct_of_raw_orders": 2.671
+    },
+    {
+      "city_raw": "hyderabad ",
+      "canonical_city": "Hyderabad",
+      "city_issue_type": "CASE_AND_WHITESPACE",
+      "is_city_mapped": true,
+      "raw_row_count": 9041,
+      "pct_of_raw_orders": 2.657
+    },
+    {
+      "city_raw": "Hyd",
+      "canonical_city": "Hyderabad",
+      "city_issue_type": "ALIAS_ABBREVIATION",
+      "is_city_mapped": true,
+      "raw_row_count": 9035,
+      "pct_of_raw_orders": 2.655
+    }
+  ],
+  "cross_table_consistency": [
+    {
+      "comparison": "orders vs stores (all non-test events)",
+      "checked_rows": 335647,
+      "mismatch_rows": 0.0
+    },
+    {
+      "comparison": "orders vs riders (all non-test events)",
+      "checked_rows": 335647,
+      "mismatch_rows": 0.0
+    },
+    {
+      "comparison": "orders vs customers (all non-test events)",
+      "checked_rows": 335647,
+      "mismatch_rows": 0.0
+    },
+    {
+      "comparison": "orders vs stores (test orders)",
+      "checked_rows": 900,
+      "mismatch_rows": 0.0
+    }
+  ]
+}

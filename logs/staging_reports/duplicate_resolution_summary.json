@@ -1,0 +1,162 @@
+{
+  "totals_by_decision": [
+    {
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT",
+      "dup_groups": 3702,
+      "raw_rows_involved": 7404.0,
+      "extra_copies": 3702.0
+    }
+  ],
+  "by_raw_differing_fields": [
+    {
+      "raw_differing_fields": "NONE (exact raw duplicate)",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT",
+      "dup_groups": 1133,
+      "extra_copies": 1133.0
+    },
+    {
+      "raw_differing_fields": "city",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT",
+      "dup_groups": 1022,
+      "extra_copies": 1022.0
+    },
+    {
+      "raw_differing_fields": "created_at, source_system",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT",
+      "dup_groups": 775,
+      "extra_copies": 775.0
+    },
+    {
+      "raw_differing_fields": "city, created_at, source_system",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT",
+      "dup_groups": 772,
+      "extra_copies": 772.0
+    }
+  ],
+  "by_source_combination": [
+    {
+      "all_source_systems": "app",
+      "representative_source_system": "app",
+      "dup_groups": 1845
+    },
+    {
+      "all_source_systems": "app | legacy_pos",
+      "representative_source_system": "app",
+      "dup_groups": 1547
+    },
+    {
+      "all_source_systems": "legacy_pos",
+      "representative_source_system": "legacy_pos",
+      "dup_groups": 310
+    }
+  ],
+  "by_record_type": [
+    {
+      "record_type": "BASE_ORDER",
+      "dup_groups": 3562,
+      "extra_copies": 3562.0
+    },
+    {
+      "record_type": "REFUND_EVENT",
+      "dup_groups": 123,
+      "extra_copies": 123.0
+    },
+    {
+      "record_type": "TEST_ORDER",
+      "dup_groups": 17,
+      "extra_copies": 17.0
+    }
+  ],
+  "sample_rows": [
+    {
+      "order_id": "O0000129",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "mumbai",
+      "raw_differing_fields": "city, created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0000131",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "Gurugram",
+      "raw_differing_fields": "created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0000206",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "Bengaluru",
+      "raw_differing_fields": "created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0000438",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "gurugram",
+      "raw_differing_fields": "city, created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0000725",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "Mumbai",
+      "raw_differing_fields": "city, created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0000802",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "Bengaluru",
+      "raw_differing_fields": "created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0000817",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "Mumbai",
+      "raw_differing_fields": "city, created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0000887",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "Hyderabad",
+      "raw_differing_fields": "city, created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0001287",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "Hyderabad",
+      "raw_differing_fields": "created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    },
+    {
+      "order_id": "O0001497",
+      "raw_record_count": 2,
+      "representative_source_system": "app",
+      "representative_city_raw": "Mumbai",
+      "raw_differing_fields": "created_at, source_system",
+      "std_differing_fields": "NONE",
+      "resolution_decision": "DEDUPLICATED_EQUIVALENT"
+    }
+  ]
+}
