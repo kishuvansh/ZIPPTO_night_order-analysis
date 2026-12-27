@@ -1,0 +1,8 @@
+# Zippto Night Owl — Runtime & Dashboard Dependencies
+streamlit==1.58.0
+plotly==6.6.0
+pandas==2.3.1
+numpy==2.3.2
+pyarrow==23.0.0
+duckdb==1.5.1
+scipy==1.16.1

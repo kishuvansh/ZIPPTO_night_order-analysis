@@ -1,0 +1,11 @@
+covariate,control_mean,control_sd,treat_mean,treat_sd,abs_diff,smd,test,p_value,notes
+Customer tenure at launch (days),256.5688,115.8006,253.6172,115.2467,-2.9516,-0.02555,Welch t-test,0.0088,KS p=0.0214
+Pre-launch conversion (Weeks 1-8),0.8577,0.3494,0.8682,0.3383,0.0105,0.03058,Two-prop z-test,0.0017,
+Pre-launch orders / customer (Weeks 1-8),3.4141,3.0688,3.4076,3.0245,-0.0065,-0.00215,Welch t-test,0.8257,KS p=0.1823
+Pre-launch GMV / customer (INR),1972.9106,1849.8175,1961.7794,1815.3763,-11.1312,-0.00607,Welch t-test,0.5337,KS p=0.1650
+Pre-launch net GMV / customer (INR),1938.3735,1822.4452,1925.2889,1785.8606,-13.0846,-0.00725,Welch t-test,0.4574,KS p=0.1626
+Pre-launch CM / customer (INR),325.9711,315.6515,323.3703,308.7822,-2.6008,-0.00833,Welch t-test,0.3934,KS p=0.1223
+City share: Bengaluru,0.3406,0.4739,0.3439,0.475,0.0033,0.00692,Two-prop z-test,0.4784,"Omnibus city chi2=2.4062, p=0.4925"
+City share: Gurugram,0.1817,0.3856,0.1767,0.3815,-0.005,-0.01293,Two-prop z-test,0.1852,"Omnibus city chi2=2.4062, p=0.4925"
+City share: Hyderabad,0.1785,0.3829,0.1767,0.3814,-0.0018,-0.00484,Two-prop z-test,0.6203,"Omnibus city chi2=2.4062, p=0.4925"
+City share: Mumbai,0.2992,0.4579,0.3027,0.4595,0.0035,0.00768,Two-prop z-test,0.4311,"Omnibus city chi2=2.4062, p=0.4925"

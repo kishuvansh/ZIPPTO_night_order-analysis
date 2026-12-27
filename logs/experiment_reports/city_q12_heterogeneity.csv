@@ -1,0 +1,5 @@
+city,control_n,treat_n,ctrl_night_ord_per_user,treat_night_ord_per_user,abs_diff,rel_lift_pct,ci_95_low,ci_95_high,p_value
+Bengaluru,7119,7255,0.6646,0.7359,0.0713,10.74,0.0213,0.1236,0.0058
+Gurugram,3798,3729,0.628,0.7654,0.1374,21.88,0.0676,0.207,0.00012
+Hyderabad,3731,3727,0.6449,0.7124,0.0675,10.47,-0.0014,0.1364,0.05295
+Mumbai,6254,6387,0.6503,0.7681,0.1178,18.12,0.0637,0.1724,2e-05

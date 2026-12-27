@@ -1,0 +1,116 @@
+[
+  {
+    "check": "total_assigned_customers_42000",
+    "actual": 42000,
+    "expected": 42000,
+    "status": "PASS"
+  },
+  {
+    "check": "unique_customer_ids_42000",
+    "actual": 42000,
+    "expected": 42000,
+    "status": "PASS"
+  },
+  {
+    "check": "treat_control_counts_exact",
+    "actual": "21098/20902",
+    "expected": "21098/20902",
+    "status": "PASS"
+  },
+  {
+    "check": "zero_order_customers_included",
+    "actual": 4420,
+    "expected": 4420,
+    "status": "PASS"
+  },
+  {
+    "check": "no_duplicate_orders_in_fact",
+    "actual": 0,
+    "expected": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "no_refund_rows_in_fact_orders",
+    "actual": 0,
+    "expected": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "no_pre_launch_night_orders",
+    "actual": 0,
+    "expected": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "no_date_boundary_leakage",
+    "actual": 0,
+    "expected": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "no_refund_orig_date_leakage",
+    "actual": 0,
+    "expected": 0,
+    "status": "PASS"
+  },
+  {
+    "check": "unallocated_store_night_cost_zero",
+    "actual": 0.0,
+    "expected": 0.0,
+    "status": "PASS"
+  },
+  {
+    "check": "night_orders_reconcile_to_fact",
+    "actual": 29343,
+    "expected": 29343,
+    "status": "PASS"
+  },
+  {
+    "check": "day_orders_reconcile_to_fact",
+    "actual": 144383,
+    "expected": 144383,
+    "status": "PASS"
+  },
+  {
+    "check": "night_cm_reconciles_to_fact",
+    "actual": -714893.05,
+    "expected": -714893.05,
+    "status": "PASS"
+  },
+  {
+    "check": "day_cm_reconciles_to_fact",
+    "actual": 13699481.55,
+    "expected": 13699481.55,
+    "status": "PASS"
+  },
+  {
+    "check": "weekly_night_orders_sum_matches",
+    "actual": 29343,
+    "expected": 29343,
+    "status": "PASS"
+  },
+  {
+    "check": "weekly_denominators_all_42000",
+    "actual": 336000,
+    "expected": 336000,
+    "status": "PASS"
+  },
+  {
+    "check": "bootstrap_seed_reproducibility",
+    "actual": 0.066741,
+    "expected": 0.066741,
+    "status": "PASS"
+  },
+  {
+    "check": "q1_to_q11_untouched",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "check": "prior_layers_unchanged",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  }
+]

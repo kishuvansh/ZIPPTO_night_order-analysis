@@ -1,0 +1,386 @@
+{
+  "total_checks": 54,
+  "passed": 54,
+  "failed": 0,
+  "parquet_bundle_mib": 3.687,
+  "checks": [
+    {
+      "check": "all_22_tables_match_keys",
+      "actual": true,
+      "expected": true,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:agg_customer_band",
+      "actual": 81564,
+      "expected": 81564,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:agg_delivery_time",
+      "actual": 489,
+      "expected": 489,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:agg_order_cube",
+      "actual": 17099,
+      "expected": 17099,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:audit_city_report",
+      "actual": 13,
+      "expected": 13,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:audit_cross_table_city_check",
+      "actual": 4,
+      "expected": 4,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:audit_dq_validation_results",
+      "actual": 36,
+      "expected": 36,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:audit_dup_summary",
+      "actual": 6,
+      "expected": 6,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:audit_reconciliation_summary",
+      "actual": 17,
+      "expected": 17,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:audit_timestamp_report",
+      "actual": 4,
+      "expected": 4,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:business_question_answers",
+      "actual": 12,
+      "expected": 12,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:dim_date",
+      "actual": 112,
+      "expected": 112,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:dim_hour_band",
+      "actual": 24,
+      "expected": 24,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:dim_stores",
+      "actual": 28,
+      "expected": 28,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:exp_baseline_balance",
+      "actual": 10,
+      "expected": 10,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:exp_novelty_weekly",
+      "actual": 8,
+      "expected": 8,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:exp_summary_results",
+      "actual": 13,
+      "expected": 13,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:fact_store_night_costs",
+      "actual": 896,
+      "expected": 896,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:mart_city_hour_band_economics",
+      "actual": 12,
+      "expected": 12,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:mart_customer_night_metrics",
+      "actual": 42000,
+      "expected": 42000,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:mart_unit_economics_by_hour_band",
+      "actual": 9,
+      "expected": 9,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:mart_weekly_city_performance",
+      "actual": 96,
+      "expected": 96,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "row_count_parity:meta_ingestion_log",
+      "actual": 7,
+      "expected": 7,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:delivered_orders",
+      "actual": 316981.0,
+      "expected": 316981.0,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:on_time_orders",
+      "actual": 214986.0,
+      "expected": 214986.0,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:gmv",
+      "actual": 179631206.2,
+      "expected": 179631206.2,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:discount",
+      "actual": 3707360.81,
+      "expected": 3707360.81,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:refund_gmv",
+      "actual": 3374553.45,
+      "expected": 3374553.45,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:net_gmv",
+      "actual": 176256652.75,
+      "expected": 176256652.75,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:net_revenue_inr",
+      "actual": 42615139.2268,
+      "expected": 42615139.2268,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:rider_cost_inr",
+      "actual": 11714970.0,
+      "expected": 11714970.0,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:packaging_cost_inr",
+      "actual": 2218867.0,
+      "expected": 2218867.0,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:allocated_store_cost_inr",
+      "actual": 2060800.0,
+      "expected": 2060800.0,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "cube_sum_parity:contribution_margin_inr",
+      "actual": 26620502.2268,
+      "expected": 26620502.2268,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q1_delivered_orders_16w",
+      "actual": 316981,
+      "expected": 316981,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q2_post_net_gmv",
+      "actual": 95121024.41,
+      "expected": 95121024.41,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q3_night_share_pct",
+      "actual": 16.89,
+      "expected": 16.89,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q4_night_aov",
+      "actual": 475.08,
+      "expected": 475.08,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q4_day_aov",
+      "actual": 575.3,
+      "expected": 575.3,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q5_night_on_time_pct",
+      "actual": 80.31,
+      "expected": 80.31,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q5_day_on_time_pct",
+      "actual": 66.58,
+      "expected": 66.58,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q6_night_cm_per_ord",
+      "actual": -24.36,
+      "expected": -24.36,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q6_day_cm_per_ord",
+      "actual": 94.88,
+      "expected": 94.88,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q8_night_repeat_pct",
+      "actual": 85.72,
+      "expected": 85.72,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q9_night_refund_pct",
+      "actual": 2.72,
+      "expected": 2.72,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q9_day_refund_pct",
+      "actual": 1.81,
+      "expected": 1.81,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_store_night_fixed_cost_total",
+      "actual": 2060800.0,
+      "expected": 2060800.0,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q12_rel_lift_pct",
+      "actual": 14.85,
+      "expected": 14.85,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q12_ctrl_ord_per_user",
+      "actual": 0.6501,
+      "expected": 0.6501,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_q12_treat_ord_per_user",
+      "actual": 0.7467,
+      "expected": 0.7467,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_nov_w9_lift_pct",
+      "actual": 36.57,
+      "expected": 36.57,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "kpi_nov_w16_lift_pct",
+      "actual": -0.03,
+      "expected": -0.03,
+      "diff": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "no_hardcoded_local_paths_in_dashboard",
+      "actual": 0,
+      "expected": 0,
+      "diff": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "parquet_bundle_under_10_mib",
+      "actual": true,
+      "expected": true,
+      "diff": 0,
+      "status": "PASS"
+    }
+  ]
+}

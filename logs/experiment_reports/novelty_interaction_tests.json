@@ -1,0 +1,94 @@
+[
+  {
+    "outcome": "night_orders_per_customer",
+    "control_weekly_slope": 0.000466,
+    "control_slope_p": 0.1204,
+    "treat_weekly_slope": -0.002908,
+    "treat_slope_p": 0.0,
+    "interaction_slope_diff": -0.003375,
+    "interaction_slope_ci_95": [
+      -0.004225,
+      -0.00251
+    ],
+    "interaction_slope_p": 0.0,
+    "early_w9_10_vs_late_w15_16_diff": -0.02219,
+    "early_vs_late_ci_95": [
+      -0.02803,
+      -0.01653
+    ],
+    "early_vs_late_p": 0.0,
+    "h1_w9_12_vs_h2_w13_16_diff": -0.01192,
+    "h1_vs_h2_p": 0.0,
+    "omnibus_7df_wald_chi2": 67.2637,
+    "omnibus_7df_wald_p": 0.0
+  },
+  {
+    "outcome": "night_conversion_rate",
+    "control_weekly_slope": 0.000411,
+    "control_slope_p": 0.07468,
+    "treat_weekly_slope": -0.002008,
+    "treat_slope_p": 0.0,
+    "interaction_slope_diff": -0.002419,
+    "interaction_slope_ci_95": [
+      -0.003078,
+      -0.00179
+    ],
+    "interaction_slope_p": 0.0,
+    "early_w9_10_vs_late_w15_16_diff": -0.01591,
+    "early_vs_late_ci_95": [
+      -0.02011,
+      -0.01159
+    ],
+    "early_vs_late_p": 0.0,
+    "h1_w9_12_vs_h2_w13_16_diff": -0.0083,
+    "h1_vs_h2_p": 0.0,
+    "omnibus_7df_wald_chi2": 65.4157,
+    "omnibus_7df_wald_p": 0.0
+  },
+  {
+    "outcome": "night_cm_per_customer_inr",
+    "control_weekly_slope": -0.072905,
+    "control_slope_p": 3e-05,
+    "treat_weekly_slope": 0.017721,
+    "treat_slope_p": 0.43665,
+    "interaction_slope_diff": 0.090625,
+    "interaction_slope_ci_95": [
+      0.035137,
+      0.145865
+    ],
+    "interaction_slope_p": 0.00143,
+    "early_w9_10_vs_late_w15_16_diff": 0.57705,
+    "early_vs_late_ci_95": [
+      0.23812,
+      0.93276
+    ],
+    "early_vs_late_p": 0.00123,
+    "h1_w9_12_vs_h2_w13_16_diff": 0.31627,
+    "h1_vs_h2_p": 0.01587,
+    "omnibus_7df_wald_chi2": 11.5321,
+    "omnibus_7df_wald_p": 0.11704
+  },
+  {
+    "outcome": "night_cm_pre_store_per_customer_inr",
+    "control_weekly_slope": 0.040951,
+    "control_slope_p": 0.08028,
+    "treat_weekly_slope": -0.095077,
+    "treat_slope_p": 0.0,
+    "interaction_slope_diff": -0.136028,
+    "interaction_slope_ci_95": [
+      -0.197391,
+      -0.075348
+    ],
+    "interaction_slope_p": 1e-05,
+    "early_w9_10_vs_late_w15_16_diff": -0.91328,
+    "early_vs_late_ci_95": [
+      -1.31016,
+      -0.50556
+    ],
+    "early_vs_late_p": 1e-05,
+    "h1_w9_12_vs_h2_w13_16_diff": -0.44947,
+    "h1_vs_h2_p": 0.00159,
+    "omnibus_7df_wald_chi2": 25.6856,
+    "omnibus_7df_wald_p": 0.00057
+  }
+]

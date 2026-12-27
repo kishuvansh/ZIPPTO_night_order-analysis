@@ -10,12 +10,34 @@ data/*.duckdb*
 *.db
 
 # =============================================================================
-# Raw External Dataset (download separately from release URL; see README.md)
+# Raw External Datasets & Temporary Exports
 # =============================================================================
 zippto_dataset/
 zippto_night_owl_v1/
 *.zip
 *.tar.gz
+tmp/
+exports/
+# Block loose raw CSV files anywhere, while allowing tiny dashboard summary CSVs
+*.csv
+!logs/experiment_reports/*.csv
+
+# =============================================================================
+# Curated Analytical Parquet Marts (EXPLICITLY ALLOWED for Streamlit Cloud)
+# =============================================================================
+!data/marts_parquet/
+!data/marts_parquet/*.parquet
+!data/marts_parquet/manifest.json
+
+# =============================================================================
+# Logs (ignore runtime log files; keep structured experiment outputs used by UI)
+# =============================================================================
+*.log
+logs/*.log
+logs/**/*.log
+!logs/experiment_reports/
+!logs/experiment_reports/*.json
+!logs/experiment_reports/*.csv
 
 # =============================================================================
 # Personal Scratch & Local Experiments (exclude from final submission)
@@ -66,10 +88,3 @@ Thumbs.db
 *.tmp
 *.swp
 *.bak
-
-# =============================================================================
-# Note: Structured JSON audit logs in logs/ and Markdown reports in reports/
-# ARE intentionally tracked for reproducibility and grading evidence.
-# Compact Parquet marts (if added later for Streamlit Cloud) can live under
-# data/marts_parquet/ and be tracked explicitly if needed.
-# =============================================================================
